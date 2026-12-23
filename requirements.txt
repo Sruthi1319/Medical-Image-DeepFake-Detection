@@ -10,3 +10,4 @@ scikit-learn
 matplotlib
 PyWavelets
 reportlab
+plotly

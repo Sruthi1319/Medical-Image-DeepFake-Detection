@@ -1,0 +1,185 @@
+
+/* =========================================
+   MEDICAL AI DASHBOARD - PROFESSIONAL UI
+========================================= */
+
+.stApp {
+    background: #0b1120;
+    color: #e5e7eb;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Main content */
+
+.block-container {
+    max-width: 1450px;
+    padding: 2rem 2.5rem 3rem;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background: #151d2e;
+    border-right: 1px solid #273449;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #f8fafc;
+    font-size: 25px;
+}
+
+section[data-testid="stSidebar"] p {
+    color: #cbd5e1;
+}
+
+/* Main header */
+
+.main-title {
+    color: #f8fafc;
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.sub-title {
+    color: #94a3b8;
+    font-size: 15px;
+    margin-bottom: 18px;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    color: #f8fafc !important;
+    font-weight: 650 !important;
+}
+
+h2 {
+    font-size: 26px !important;
+}
+
+h3 {
+    font-size: 20px !important;
+}
+
+/* Dividers */
+
+hr {
+    border-color: #273449;
+}
+
+/* Metric cards */
+
+div[data-testid="stMetric"] {
+    background: #151f32;
+    border: 1px solid #293a53;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #aabbd0;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #f8fafc;
+    font-weight: 700;
+}
+
+/* Buttons */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+}
+
+/* Upload area */
+
+[data-testid="stFileUploader"] {
+    background: #151f32;
+    border: 1px dashed #3b82f6;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Dataframe */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #293a53;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Expanders */
+
+[data-testid="stExpander"] {
+    background: #121c2e;
+    border: 1px solid #293a53;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* Progress bar */
+
+.stProgress > div > div > div {
+    background: #3b82f6;
+}
+
+/* Images */
+
+[data-testid="stImage"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+[data-testid="stImage"] img {
+    object-fit: contain;
+    max-height: 520px;
+}
+
+/* Alerts */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* Captions */
+
+.stCaption {
+    color: #94a3b8;
+}
+
+/* Charts */
+
+[data-testid="stPlotlyChart"] {
+    background: #111a2b;
+    border: 1px solid #273449;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+    .block-container {
+        padding: 1rem;
+    }
+
+    .main-title {
+        font-size: 23px;
+    }
+}

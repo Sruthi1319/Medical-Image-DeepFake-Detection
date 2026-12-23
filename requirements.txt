@@ -5,7 +5,7 @@ torchvision
 numpy
 pandas
 Pillow
-opencv-python
+opencv-python-headless
 scikit-learn
 matplotlib
 PyWavelets
